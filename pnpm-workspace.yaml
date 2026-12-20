@@ -5,8 +5,8 @@ packages:
 
 catalog:
   "@types/node": ^24.19.2
-  tsx: ^4.23.15
-  typescript: 7.0.2
+  tsx: ^4.23.16
+  typescript: 7.1.2
 
 minimumReleaseAge: 1440 # one day
 minimumReleaseAgeStrict: false
